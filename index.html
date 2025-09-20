@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    
+    <div class="container">
+        <!-- display -->
+        <div id="display">
+            <div id="input">0</div>
+            <div id="output"></div>
+        </div>
+        <!-- line 1 -->
+        <div class="line" id="line1">
+            <div class="btn operator gray-btn" id="c-btn">C</div>
+            <div class="btn operator gray-btn" id="sign-btn">+/-</div>
+            <div class="btn operator gray-btn" id="percent-btn">%</div>
+            <div class="btn operator blue-btn" id="divide-btn">/</div>
+        </div>
+        <!-- line 2 -->
+        <div class="line" id="line2">
+            <div class="btn num" id="num7-btn">7</div>
+            <div class="btn num" id="num8-btn">8</div>
+            <div class="btn num" id="num9-btn">9</div>
+            <div class="btn operator blue-btn" id="multy-btn">*</div>
+        </div>
+        <!-- line 3 -->
+        <div class="line" id="line3">
+            <div class="btn num" id="num4-btn">4</div>
+            <div class="btn num" id="num5-btn">5</div>
+            <div class="btn num" id="num6-btn">6</div>
+            <div class="btn operator blue-btn" id="minus-btn">-</div>
+        </div>
+        <!-- line 4 -->
+        <div class="line" id="line4">
+            <div class="btn num" id="num1-btn">1</div>
+            <div class="btn num" id="num2-btn">2</div>
+            <div class="btn num" id="num3-btn">3</div>
+            <div class="btn operator blue-btn" id="plus-btn">+</div>
+        </div>
+        <!-- line 5 -->
+        <div class="line" id="line5">
+            <div class="btn" id="dot-btn">.</div>
+            <div class="btn num" id="num0-btn">0</div>
+            <div class="btn" id="delete-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" class="size-4">
+                    <path fill-rule="evenodd" d="M6.414 3c-.464 0-.909.184-1.237.513L1.22 7.47a.75.75 0 0 0 0 1.06l3.957 3.957A1.75 1.75 0 0 0 6.414 13h5.836A2.75 2.75 0 0 0 15 10.25v-4.5A2.75 2.75 0 0 0 12.25 3H6.414ZM8.28 5.72a.75.75 0 0 0-1.06 1.06L8.44 8 7.22 9.22a.75.75 0 1 0 1.06 1.06L9.5 9.06l1.22 1.22a.75.75 0 1 0 1.06-1.06L10.56 8l1.22-1.22a.75.75 0 0 0-1.06-1.06L9.5 6.94 8.28 5.72Z" clip-rule="evenodd" />
+                </svg>
+            </div>
+            <div class="btn operator blue-btn" id="equal-btn">=</div>
+        </div>
+
+    </div>
+        
+
+    <script src="./script.js"></script>
+</body>
+</html>
